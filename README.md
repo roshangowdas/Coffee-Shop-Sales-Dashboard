@@ -18,7 +18,7 @@ This project is an interactive **Power BI dashboard** built using the Coffee Sho
 - DAX  
 
 ## 📷 Output Screenshot  
-![Dashboard Screenshot](output.jpeg)
+![Dashboard Screenshot](output.png)
 
 ## 📌 Purpose  
 To create a clean and interactive dashboard for analyzing coffee shop sales data.
